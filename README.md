@@ -1,4 +1,4 @@
-# Decry-Ecry
+# Hide The Text
 A lightweight Python-based tool for encrypting and decrypting text using a custom Caesar cipher logic. Originally designed for 4-digit codes, this version supports unlimited text length and handles letters, numbers, and symbols.
 
 Features
